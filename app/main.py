@@ -38,3 +38,8 @@ def predict(fleur: Fleur):
         idx = int(model.predict(x)[0])
     PREDICTIONS.labels(classe=CLASSES[idx]).inc()
     return {"classe": CLASSES[idx], "version": APP_VERSION}
+
+
+@app.get("/version")
+def version():
+    return {"version": APP_VERSION}
