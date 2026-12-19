@@ -1,0 +1,10 @@
+repos:
+  - repo: https://github.com/astral-sh/ruff-pre-commit
+    rev: v0.17.6          # version épinglée
+    hooks:
+      - id: ruff          # analyse statique
+      - id: ruff-format   # formatage
+  - repo: https://github.com/gitleaks/gitleaks
+    rev: v8.24.2
+    hooks:
+      - id: gitleaks      # détection de secrets (clés, mots de passe)

@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+# le modèle est un artefact reconstruit, pas du code source
+model/
+.pytest_cache/
+.ruff_cache/
